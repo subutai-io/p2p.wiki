@@ -16,3 +16,5 @@ DHT client requests list of single proxy server from list of proxies. When DHT s
 When both clients successfully handshake with proxy they start to communicate with each other, using received Tunnel ID (Proxy uses Tunnel ID to route packets to a destination peer).
 
 Handshake procedure between two peers is a simple encoded message, which contains ID, TAP IP address and it's MAC address. This information is going to be stored in a peer table and used to route packet received by TUN/TAP device to it's destination.
+
+[[https://github.com/subutai-io/p2p.wiki/blob/master/instance-flow.png|alt=Instance Flow]]
