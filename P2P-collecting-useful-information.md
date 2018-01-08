@@ -1,6 +1,6 @@
 When you try to ezssh and it fails it can be a tray problem or p2p problem. Here is a set of steps you may want to perform to designate failing part: 
 
-# Managing p2p service 
+## Managing p2p service 
 
 On linux client machine: 
 `systemctl restart p2p.service` 
@@ -14,7 +14,7 @@ On MacOS:
 On Windows: via Service Manager 
 `services.msc` 
 
-# Manual p2p connection 
+## Manual p2p connection 
 
 * Check p2p version with `p2p -v`. It should be the same as on resource host you connect to. To check RH p2p version you need to SSH into it and execute `subutai.p2p -v`. 
 * Go to this URL https://hub.subut.ai/rest/v1/tray/environments. You will see output similar to this: 
@@ -47,7 +47,7 @@ On Windows: via Service Manager
 * If you see "No IP assigned" under `Peers`: field - this probably related to p2p problems. But note - it takes some time to connect to environment, so give it about 5 minutes to finish connection procedure. 
 * If you can see IP under `Peers`: field - you can try to ping it from command line. If ping works - p2p works. 
 
-# Logs 
+## Logs 
 
 To collect logs: 
 
@@ -69,7 +69,7 @@ On Windows: We are not storing logs yet, so to get p2p logs you need to stop p2p
 
 All output related to p2p will appear in this windows, so you can copy&paste it 
 
-# Providing useful information 
+## Providing useful information 
 
 When you want to report a problem related to p2p you need to provide the following information: 
 
