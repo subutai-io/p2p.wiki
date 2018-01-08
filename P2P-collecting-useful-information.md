@@ -1,8 +1,8 @@
-When you try to ezssh and it fails it can be a tray problem or p2p problem. Here is a set of steps you may want to perform to designate failing part: 
+When you try to EZSSH and it fails it can be a Tray problem or P2P problem. Here is a set of steps you may want to perform to designate failing part: 
 
 ## Managing p2p service 
 
-On linux client machine: 
+On Linux client machine: 
 
 `systemctl restart p2p.service` 
 
