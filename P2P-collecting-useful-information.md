@@ -3,6 +3,7 @@ When you try to ezssh and it fails it can be a tray problem or p2p problem. Here
 ## Managing p2p service 
 
 On linux client machine: 
+
 `systemctl restart p2p.service` 
 
 On RH: 
