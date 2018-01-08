@@ -7,12 +7,15 @@ On linux client machine:
 `systemctl restart p2p.service` 
 
 On RH: 
+
 `systemctl restart snap.subutai.p2p-service.service` 
 
 On MacOS: 
+
 `sudo launchctl unload /Library/LaunchDaemons/io.subutai.p2p.daemon.plist && sudo launchctl load /Library/LaunchDaemons/io.subutai.p2p.daemon.plist` 
 
 On Windows: via Service Manager 
+
 `services.msc` 
 
 ## Manual p2p connection 
