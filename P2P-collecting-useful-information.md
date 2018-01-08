@@ -49,6 +49,7 @@ On Windows: via Service Manager
 * In your terminal you need to run the following command: `p2p start -ip dhcp -hash <ENVIRONMENT_HASH> -key <ENVIRONMENT_KEY>`. Values for <ENVIRONMENT_HASH> and <ENVIRONMENT_KEY> you can find in output from previous step: 
 
 `"environment_key": "e2bcec470e6232459e9f3413daf0e526",`
+
 `"environment_hash": "swarm-ba037c36-38ba-4191-8a28-d8b075b53a05",` 
 
 * After p2p start command finish run p2p debug. Now you should see that you are trying to connect to swarm. 
