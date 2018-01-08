@@ -23,6 +23,7 @@ On Windows: via Service Manager
 * Check p2p version with `p2p -v`. It should be the same as on resource host you connect to. To check RH p2p version you need to SSH into it and execute `subutai.p2p -v`. 
 * Go to this URL https://hub.subut.ai/rest/v1/tray/environments. You will see output similar to this: 
 
+
 `[`
   `{`
     `"environment_ttl": 3600,`
@@ -44,9 +45,12 @@ On Windows: via Service Manager
   `}`
 `]` 
 
+
 * In your terminal you need to run the following command: `p2p start -ip dhcp -hash <ENVIRONMENT_HASH> -key <ENVIRONMENT_KEY>`. Values for <ENVIRONMENT_HASH> and <ENVIRONMENT_KEY> you can find in output from previous step: 
+
 `"environment_key": "e2bcec470e6232459e9f3413daf0e526",`
 `"environment_hash": "swarm-ba037c36-38ba-4191-8a28-d8b075b53a05",` 
+
 * After p2p start command finish run p2p debug. Now you should see that you are trying to connect to swarm. 
 * If you see "No IP assigned" under `Peers`: field - this probably related to p2p problems. But note - it takes some time to connect to environment, so give it about 5 minutes to finish connection procedure. 
 * If you can see IP under `Peers`: field - you can try to ping it from command line. If ping works - p2p works. 
