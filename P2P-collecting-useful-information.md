@@ -21,7 +21,7 @@ On Windows: via Service Manager
 ## Manual p2p connection 
 
 * Check p2p version with `p2p -v`. It should be the same as on resource host you connect to. To check RH p2p version you need to SSH into it and execute `subutai.p2p -v`. 
-* Go to this URL https://hub.subut.ai/rest/v1/tray/environments. You will see output similar to this: 
+* Go to this URL https://bazaar.subutai.io/rest/v1/tray/environments. You will see output similar to this: 
 
 ```
 [
@@ -85,5 +85,5 @@ When you want to report a problem related to p2p you need to provide the followi
 
 * Output of `p2p -v` 
 * Output of `p2p debug` 
-* Output of https://hub.subut.ai/rest/v1/tray/environments 
+* Output of https://bazaar.subutai.io/rest/v1/tray/environments 
 * P2P logs
