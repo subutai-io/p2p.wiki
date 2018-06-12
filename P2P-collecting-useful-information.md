@@ -8,7 +8,7 @@ On Linux client machine:
 
 On RH: 
 
-`systemctl restart snap.subutai.p2p-service.service` 
+`systemctl restart subutai-p2p.service` 
 
 On MacOS: 
 
